@@ -32,8 +32,7 @@ pipeline {
   post {
 
     success {
-         archiveArtifacts artifacts: '*.tar', fingerprint: true 
-
+       
          emailext(
              subject: "SUCCESS: Job '${JOB_NAME} [${BUILD_NUMBER}]'",
              body: """

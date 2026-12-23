@@ -10,7 +10,7 @@ pipeline {
   stages {
     stage('code') {
       steps {
-        git url:"https://github.com/tkasrarul12/jenkins-email-notification.git", branch:"main"
+        git url:"https://github.com/tkasrarul12/jenkins-email-verifcation-02.git", branch:"main"
       }
     }
     stage('build') {
@@ -43,7 +43,7 @@ pipeline {
                   <p>Docker Image: ${DOCKER_IMAGE}</p>
                 """,
                 mimeType: 'text/html',
-                to: 'trainerbhopal10@gmail.com'
+                to: 'tashadkasrari12@gmail.com'
            )
     }
 
@@ -57,7 +57,7 @@ pipeline {
                     <p>Please check Jenkins logs.</p>
                   """,
                   mimeType: 'text/html',
-                  to: 'trainerbhopal10@gmail.com'
+                  to: 'tashadkasrari12@gmail.com'
             )
     }
   }

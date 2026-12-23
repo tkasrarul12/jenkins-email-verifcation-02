@@ -1,5 +1,5 @@
 pipeline {
-  agent { label "${AGENT_LABEL}"}
+  agent { label 'slave01'}
 
   environment {
     IMAGE_NAME = "netapp"
